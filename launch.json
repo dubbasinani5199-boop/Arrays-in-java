@@ -1,0 +1,105 @@
+{
+    // Use IntelliSense to learn about possible attributes.
+    // Hover to view descriptions of existing attributes.
+    // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Current File",
+            "request": "launch",
+            "mainClass": "${file}"
+        },
+        {
+            "type": "java",
+            "name": "ArrayMax",
+            "request": "launch",
+            "mainClass": "ArrayMax",
+            "projectName": "DSA_JAVA_bd0fb047"
+        },
+        {
+            "type": "java",
+            "name": "ArrayMin",
+            "request": "launch",
+            "mainClass": "ArrayMin",
+            "projectName": "DSA_JAVA_bd0fb047"
+        },
+        {
+            "type": "java",
+            "name": "ArrayReverse",
+            "request": "launch",
+            "mainClass": "ArrayReverse",
+            "projectName": "DSA_JAVA_bd0fb047"
+        },
+        {
+            "type": "java",
+            "name": "ArraySum",
+            "request": "launch",
+            "mainClass": "ArraySum",
+            "projectName": "DSA_JAVA_bd0fb047"
+        },
+        {
+            "type": "java",
+            "name": "CopyArray",
+            "request": "launch",
+            "mainClass": "CopyArray",
+            "projectName": "DSA_JAVA_bd0fb047"
+        },
+        {
+            "type": "java",
+            "name": "CountEvenOdd",
+            "request": "launch",
+            "mainClass": "CountEvenOdd",
+            "projectName": "DSA_JAVA_bd0fb047"
+        },
+        {
+            "type": "java",
+            "name": "DeleteArray",
+            "request": "launch",
+            "mainClass": "DeleteArray",
+            "projectName": "DSA_JAVA_bd0fb047"
+        },
+        {
+            "type": "java",
+            "name": "InsertArray",
+            "request": "launch",
+            "mainClass": "InsertArray",
+            "projectName": "DSA_JAVA_bd0fb047"
+        },
+        {
+            "type": "java",
+            "name": "LinearSearch",
+            "request": "launch",
+            "mainClass": "LinearSearch",
+            "projectName": "DSA_JAVA_bd0fb047"
+        },
+        {
+            "type": "java",
+            "name": "MergeArrays",
+            "request": "launch",
+            "mainClass": "MergeArrays",
+            "projectName": "DSA_JAVA_bd0fb047"
+        },
+        {
+            "type": "java",
+            "name": "SecondLargestElement",
+            "request": "launch",
+            "mainClass": "SecondLargestElement",
+            "projectName": "DSA_JAVA_bd0fb047"
+        },
+        {
+            "type": "java",
+            "name": "Sort",
+            "request": "launch",
+            "mainClass": "Sort",
+            "projectName": "DSA_JAVA_bd0fb047"
+        },
+        {
+            "type": "java",
+            "name": "UserArray",
+            "request": "launch",
+            "mainClass": "UserArray",
+            "projectName": "DSA_JAVA_bd0fb047"
+        }
+    ]
+}
